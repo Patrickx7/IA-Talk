@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: #0a0a0f;
+  color: #e6e6f0;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Subtle aurora background used across full-screen views */
+.aurora-bg {
+  background:
+    radial-gradient(60% 50% at 20% 10%, rgba(109, 94, 252, 0.18), transparent 60%),
+    radial-gradient(55% 45% at 85% 20%, rgba(34, 211, 238, 0.12), transparent 60%),
+    radial-gradient(60% 60% at 50% 100%, rgba(75, 63, 214, 0.16), transparent 60%),
+    #0a0a0f;
+}
+
+/* Thin custom scrollbar for chat panels */
+.thin-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: #2a2a3a;
+  border-radius: 9999px;
+}
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@keyframes blink {
+  0%,
+  92%,
+  100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(0.1);
+  }
+}
